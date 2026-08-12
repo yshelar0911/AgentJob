@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+data/*.db
+data/*.sqlite
+data/browser/*
+data/screenshots/*
+!data/browser/.gitkeep
+!data/screenshots/.gitkeep

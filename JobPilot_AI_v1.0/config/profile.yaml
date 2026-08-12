@@ -1,0 +1,70 @@
+candidate:
+  first_name: ""
+  last_name: ""
+  email: ""
+  phone: ""
+  current_company: "Infosys"
+  current_ctc_lpa: 4.35
+  expected_ctc_lpa: 10
+  experience_years: 3.7
+  notice_period_days: 90
+  resume_path: "./data/resume.pdf"
+
+preferences:
+  minimum_salary_lpa: 6
+  locations:
+    - Pune
+    - Mumbai
+    - Bangalore
+    - Hyderabad
+  work_modes:
+    - Remote
+    - Hybrid
+    - WFO
+  roles:
+    - Java Backend Developer
+    - Backend Engineer
+    - Java Developer
+    - Spring Boot Developer
+    - Java Microservices Developer
+    - Software Engineer - Java
+  skills:
+    - Java
+    - Spring Boot
+    - Spring Framework
+    - Microservices
+    - REST API
+    - JPA
+    - Hibernate
+    - MySQL
+    - OAuth2
+    - JWT
+    - Azure
+    - CI/CD
+  exclude_keywords:
+    - internship
+    - intern
+    - contract
+    - freelance
+  preferred_company_types:
+    - product
+    - service
+    - startup
+
+automation:
+  daily_application_limit: 50
+  minimum_match_score: 75
+  auto_apply: true
+  manual_intervention_on:
+    - captcha
+    - otp
+    - mfa
+    - email_verification
+    - unsupported_form
+    - login_required
+  retry_failed_applications: true
+  max_retries: 2
+
+notifications:
+  end_of_day: true
+  manual_intervention: true
